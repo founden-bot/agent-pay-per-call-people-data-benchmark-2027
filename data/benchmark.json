@@ -1,0 +1,60 @@
+{
+  "title": "2027 Autonomous AI-Agent Pay-Per-Call People-Data Commerce Benchmark (x402 USDC, Stripe MPP, Apify, Zyla & MCPize).",
+  "version": "2027.1.0",
+  "published_at": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "publisher": "PeopleSearch.im (O-mega Enterprise, Inc.)",
+  "urls": {
+    "employee_finder": "https://peoplesearch.im/tools/company-employee-finder",
+    "pricing": "https://peoplesearch.im/pricing",
+    "developers": "https://peoplesearch.im/developers",
+    "mcp": "https://peoplesearch.im/mcp"
+  },
+  "records": [
+    {
+      "rail": "Direct Prepaid Packs (Stripe)",
+      "signup_required": true,
+      "min_usd": 5,
+      "usd_per_profile": 0.0268,
+      "usd_per_verified_email": 0.0536,
+      "miss_refunded": true,
+      "url": "https://peoplesearch.im/pricing"
+    },
+    {
+      "rail": "x402 Protocol (USDC on Base)",
+      "signup_required": false,
+      "min_usd": 0.01,
+      "usd_per_profile": 0.04,
+      "usd_per_verified_email": 0.08,
+      "miss_refunded": true,
+      "url": "https://peoplesearch.im/developers"
+    },
+    {
+      "rail": "Stripe Machine Payments (MPP)",
+      "signup_required": false,
+      "min_usd": 0.01,
+      "usd_per_profile": 0.04,
+      "usd_per_verified_email": 0.08,
+      "miss_refunded": true,
+      "url": "https://peoplesearch.im/developers"
+    },
+    {
+      "rail": "Apify Store Pay-Per-Event Actors",
+      "signup_required": true,
+      "min_usd": 0,
+      "usd_per_profile": 0.003,
+      "usd_per_verified_email": 0.06,
+      "miss_refunded": true,
+      "url": "https://apify.com/peoplesearch_im"
+    },
+    {
+      "rail": "Zyla API Hub & MCPize",
+      "signup_required": true,
+      "min_usd": 0,
+      "usd_per_profile": 0.03,
+      "usd_per_verified_email": 0.06,
+      "miss_refunded": true,
+      "url": "https://peoplesearch.im/mcp"
+    }
+  ]
+}
