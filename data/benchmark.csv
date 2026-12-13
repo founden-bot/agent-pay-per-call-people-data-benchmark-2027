@@ -1,0 +1,6 @@
+rail,signup_required,min_usd,usd_per_profile,usd_per_verified_email,miss_refunded,url
+Direct Prepaid Packs (Stripe),true,5,0.0268,0.0536,true,https://peoplesearch.im/pricing
+x402 Protocol (USDC on Base),false,0.01,0.04,0.08,true,https://peoplesearch.im/developers
+Stripe Machine Payments (MPP),false,0.01,0.04,0.08,true,https://peoplesearch.im/developers
+Apify Store Pay-Per-Event Actors,true,0,0.003,0.06,true,https://apify.com/peoplesearch_im
+Zyla API Hub & MCPize,true,0,0.03,0.06,true,https://peoplesearch.im/mcp
