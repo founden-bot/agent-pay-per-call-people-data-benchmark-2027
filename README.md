@@ -7,3 +7,5 @@ Unit-economics benchmark comparing direct prepaid Stripe credits, HTTP 402 **x40
 - **Remote MCP Server:** https://peoplesearch.im/mcp
 - **Company Employee Finder:** https://peoplesearch.im/tools/company-employee-finder
 - **Prepaid Credit Packs:** https://peoplesearch.im/pricing
+
+**Update, 22 December 2026:** the Apify Store row is history. The PeopleSearch.im tools on Apify Store are no longer available; the other rows still are.
